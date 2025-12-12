@@ -1,0 +1,18 @@
+{
+  "name": "Лич",
+  "level": 4,
+  "hp": 100,
+  "dmg": 5,
+  "hit_chance": 100,
+  "crit_chance": 0,
+  "loot": null,
+  "abilities": [
+    {
+      "name": "Бессмертие",
+      "type": "insta_kill",
+      "chance": 1
+    }
+  ],
+  "description": "Скелет в одежде волшебника."
+}
+

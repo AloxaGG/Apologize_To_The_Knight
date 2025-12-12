@@ -1,5 +1,7 @@
 from typing import List
 import random
+from xml.dom.minidom import Entity
+
 from game.items import Item, Consumable, Weapon
 
 
@@ -99,6 +101,17 @@ class Player:
         self.max_resource += 5
         self.resource = self.max_resource
         print(f"Поздравляем! {self.name} достиг уровня {self.level}. HP +{inc_hp}, {player.resource_name} +5.")
+
+
+    def create_player_by_class(name: str, clazz: str):
+        if clazz == "Warrior":
+            return Warrior(name)
+        elif clazz == "Mage":
+            return Mage(name)
+        elif clazz == "Archer":
+            return Archer(name)
+        else:
+            raise ValueError("Unknown class")
 
 
 class Warrior(Player):
@@ -239,12 +252,3 @@ class Archer(Player):
             print("Отмена.")
             return False
 
-def create_player_by_class(name: str, clazz: str) -> Player:
-    if clazz == "Warrior":
-        return Warrior(name)
-    elif clazz == "Mage":
-        return Mage(name)
-    elif clazz == "Archer":
-        return Archer(name)
-    else:
-        raise ValueError("Unknown class")

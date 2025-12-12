@@ -1,0 +1,17 @@
+{
+  "name": "Огр",
+  "level": 1,
+  "hp": 200,
+  "dmg": 150,
+  "hit_chance": 30,
+  "crit_chance": 0,
+  "loot": null,
+  "abilities": [
+    {
+      "name": "Сломать череп",
+      "type": "insta_kill",
+      "chance": 10
+    }
+  ],
+  "description": "Гора мышц с дубиной."
+}

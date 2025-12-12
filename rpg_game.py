@@ -1,5 +1,5 @@
-from game.player import create_player_by_class, Player
-from game.world import create_world
+from game.player import Player
+from game.world import Location
 from game.battle import battle
 
 
@@ -11,14 +11,14 @@ def new_game():
     clazz_map = {"1": "Warrior", "2": "Mage", "3": "Archer"}
     clazz = clazz_map.get(choice)
 
-    player = create_player_by_class(name, clazz)
+    player = Player.create_player_by_class(name, clazz)
     print(f"Создан персонаж {player.name} — {player.clazz}.")
 
     game_loop(player)
 
 
 def game_loop(player: Player):
-    world = create_world()
+    world = Location.create_world()
     loc_index = 0
 
     while True:

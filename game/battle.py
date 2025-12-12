@@ -1,8 +1,8 @@
 import random
-from game.player import Player
+from game.player import Entity
 from game.monster import Monster
 
-def battle(player: Player, monster: Monster):
+def battle(player: Entity, monster: Monster):
     print("\n--- БОЙ НАЧАЛСЯ ---")
     print(f"{monster.name} (уровень {monster.level}): {monster.description}")
     player.defending = False

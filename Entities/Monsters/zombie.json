@@ -1,0 +1,18 @@
+{
+  "name": "Зомби",
+  "level": 1,
+  "hp": 100,
+  "dmg": 15,
+  "hit_chance": 75,
+  "crit_chance": 5,
+  "loot": null,
+  "abilities": [
+    {
+      "name": "Ярость мертвеца",
+      "type": "multi_hit",
+      "hits": 3,
+      "hit_chance": 40
+    }
+  ],
+  "description": "Разложившееся тело, двигающееся медленно."
+}
